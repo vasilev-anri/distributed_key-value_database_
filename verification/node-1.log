@@ -1,0 +1,286 @@
+discovery: OpenDHT on UDP port 4001, cluster "kvdb-live-1c883a788fc1", first node (others bootstrap from us)
+k_v_db node [::1]:9001 (id bc1a4cd7bb26658f)
+cluster of 1 node(s):
+  bc1a4cd7bb26658f  [::1]:9001  (self)
+replication factor 2, heartbeat every 250 ms, peer down after 1000 ms
+discovery: [::1]:9003 joined, cluster now has 2 nodes
+peer [::1]:9003: CONNECTING  (0/1 peers connected)
+discovery: [::1]:9002 joined, cluster now has 3 nodes
+peer [::1]:9003: CONNECTED  (1/2 peers connected)
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+PUT student101: primary is [::1]:9003, forwarding
+REPLICA_PUT student101 from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:58056
+PUT alice: primary is [::1]:9003, forwarding
+REPLICA_PUT alice from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:36151
+PUT bob: primary is [::1]:9002, forwarding
+relaying PUT_RESPONSE OK to [::1]:48262
+PUT course123: primary is [::1]:9003, forwarding
+REPLICA_PUT course123 from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:50370
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:59664
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:43095
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:39865
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:54847
+REPLICA_PUT student101 from f1dc4db431c88ced: OK
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:45055
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:40537
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:36901
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:42343
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:52063
+control: lost connection to [::1]:9003: closed by peer
+peer [::1]:9003: CONNECTING  (1/2 peers connected)
+GET student101: replica read
+GET student101: local -> OK
+peer [::1]:9003: CONNECTED  (2/2 peers connected)
+recovery: sent 3 entries to f1dc4db431c88ced
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:42361
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:51831
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:39772
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:40671
+control: lost connection to [::1]:9002: no heartbeat for 1000 ms
+peer [::1]:9002: DISCONNECTED  (1/2 peers connected)
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+discovery: [::1]:9004 joined, cluster now has 4 nodes
+peer [::1]:9004: CONNECTED  (3/3 peers connected)
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:40090
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:47019
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:39673
+PUT join-1: primary is [::1]:9004, forwarding
+relaying PUT_RESPONSE OK to [::1]:48215
+
+signal 15 (Terminated): shutting down
+stopped cleanly (3 keys stored on this node)
+discovery: OpenDHT on UDP port 4001, cluster "kvdb-live-e9c044a4ba46", first node (others bootstrap from us)
+k_v_db node [::1]:9001 (id bc1a4cd7bb26658f)
+cluster of 1 node(s):
+  bc1a4cd7bb26658f  [::1]:9001  (self)
+replication factor 2, heartbeat every 250 ms, peer down after 1000 ms
+discovery: [::1]:9002 joined, cluster now has 2 nodes
+peer [::1]:9002: CONNECTED  (1/1 peers connected)
+discovery: [::1]:9003 joined, cluster now has 3 nodes
+peer [::1]:9003: CONNECTING  (1/2 peers connected)
+peer [::1]:9003: CONNECTED  (2/2 peers connected)
+PUT student101: primary is [::1]:9003, forwarding
+REPLICA_PUT student101 from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:54208
+PUT alice: primary is [::1]:9003, forwarding
+REPLICA_PUT alice from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:38273
+PUT bob: primary is [::1]:9002, forwarding
+relaying PUT_RESPONSE OK to [::1]:40802
+PUT course123: primary is [::1]:9003, forwarding
+REPLICA_PUT course123 from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:56011
+PUT growth-3: primary is [::1]:9002, forwarding
+REPLICA_PUT growth-3 from 5d464f8d10c03f04: OK
+relaying PUT_RESPONSE OK to [::1]:56834
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:53660
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:40536
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:33504
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:33964
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:42934
+REPLICA_PUT student101 from f1dc4db431c88ced: OK
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:37251
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:49821
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:47515
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:35671
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:45821
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:49950
+PUT kotlin-network-5237650737454: primary is [::1]:9002, forwarding
+REPLICA_PUT kotlin-network-5237650737454 from 5d464f8d10c03f04: OK
+relaying PUT_RESPONSE OK to [::1]:43590
+GET kotlin-network-5237650737454: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:38164
+REPLICA_PUT kotlin-network-5237650737454 from 5d464f8d10c03f04: OK
+GET kotlin-network-5237650737454: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:52708
+REPLICA_DELETE kotlin-network-5237650737454 from 5d464f8d10c03f04: OK
+GET kotlin-network-5237650737454: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:50050
+PUT kotlin-interface-demo: primary is [::1]:9002, forwarding
+relaying PUT_RESPONSE OK to [::1]:36508
+GET kotlin-interface-demo: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:37997
+DELETE kotlin-interface-demo: primary is [::1]:9002, forwarding
+relaying DELETE_RESPONSE OK to [::1]:56182
+PUT team-check-16b334cf0879: primary is [::1]:9002, forwarding
+relaying PUT_RESPONSE OK to [::1]:58164
+GET team-check-16b334cf0879: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:47549
+GET team-check-16b334cf0879: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:55422
+DELETE team-check-16b334cf0879: primary is [::1]:9002, forwarding
+relaying DELETE_RESPONSE OK to [::1]:33184
+GET team-check-16b334cf0879: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:39738
+control: lost connection to [::1]:9003: closed by peer
+peer [::1]:9003: CONNECTING  (1/2 peers connected)
+GET student101: replica read
+GET student101: local -> OK
+peer [::1]:9003: CONNECTED  (2/2 peers connected)
+recovery: sent 3 entries to f1dc4db431c88ced
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:36615
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:55448
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:42886
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:57158
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:41717
+control: lost connection to [::1]:9002: no heartbeat for 1000 ms
+peer [::1]:9002: DISCONNECTED  (1/2 peers connected)
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+recovery: sent 2 entries to 5d464f8d10c03f04
+discovery: [::1]:9004 joined, cluster now has 4 nodes
+peer [::1]:9004: CONNECTED  (3/3 peers connected)
+recovery: sent 2 entries to 6deb943d0331fb4d
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:46774
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:48491
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:36651
+GET growth-3: primary is [::1]:9004, forwarding
+relaying GET_RESPONSE OK to [::1]:49272
+
+signal 15 (Terminated): shutting down
+stopped cleanly (4 keys stored on this node)
+discovery: OpenDHT on UDP port 4001, cluster "kvdb-live-0b4672213b1f", first node (others bootstrap from us)
+k_v_db node [::1]:9001 (id bc1a4cd7bb26658f)
+cluster of 1 node(s):
+  bc1a4cd7bb26658f  [::1]:9001  (self)
+replication factor 2, heartbeat every 250 ms, peer down after 1000 ms
+discovery: [::1]:9003 joined, cluster now has 2 nodes
+peer [::1]:9003: CONNECTING  (0/1 peers connected)
+peer [::1]:9003: CONNECTED  (1/1 peers connected)
+discovery: [::1]:9002 joined, cluster now has 3 nodes
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+PUT student101: primary is [::1]:9003, forwarding
+REPLICA_PUT student101 from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:38101
+PUT alice: primary is [::1]:9003, forwarding
+REPLICA_PUT alice from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:47651
+PUT bob: primary is [::1]:9002, forwarding
+relaying PUT_RESPONSE OK to [::1]:44288
+PUT course123: primary is [::1]:9003, forwarding
+REPLICA_PUT course123 from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:36583
+PUT growth-3: primary is [::1]:9002, forwarding
+REPLICA_PUT growth-3 from 5d464f8d10c03f04: OK
+relaying PUT_RESPONSE OK to [::1]:32798
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:53153
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:45905
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:50151
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:51055
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:42658
+REPLICA_PUT student101 from f1dc4db431c88ced: OK
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:36393
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:34845
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:43411
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:43011
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:45814
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:43513
+PUT kotlin-network-5461725376903: primary is [::1]:9002, forwarding
+relaying PUT_RESPONSE OK to [::1]:40882
+GET kotlin-network-5461725376903: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:46603
+GET kotlin-network-5461725376903: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:47245
+GET kotlin-network-5461725376903: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:55542
+PUT kotlin-interface-demo: primary is [::1]:9002, forwarding
+relaying PUT_RESPONSE OK to [::1]:58957
+GET kotlin-interface-demo: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:41118
+DELETE kotlin-interface-demo: primary is [::1]:9002, forwarding
+relaying DELETE_RESPONSE OK to [::1]:48106
+PUT team-check-a8ef170a6f54: primary is [::1]:9003, forwarding
+REPLICA_PUT team-check-a8ef170a6f54 from f1dc4db431c88ced: OK
+relaying PUT_RESPONSE OK to [::1]:55204
+GET team-check-a8ef170a6f54: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:58886
+REPLICA_PUT team-check-a8ef170a6f54 from f1dc4db431c88ced: OK
+GET team-check-a8ef170a6f54: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:34728
+DELETE team-check-a8ef170a6f54: primary is [::1]:9003, forwarding
+REPLICA_DELETE team-check-a8ef170a6f54 from f1dc4db431c88ced: OK
+relaying DELETE_RESPONSE OK to [::1]:47910
+GET team-check-a8ef170a6f54: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:46739
+control: lost connection to [::1]:9003: closed by peer
+peer [::1]:9003: CONNECTING  (1/2 peers connected)
+GET student101: replica read
+GET student101: local -> OK
+peer [::1]:9003: CONNECTED  (2/2 peers connected)
+recovery: sent 4 entries to f1dc4db431c88ced
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:36488
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:35204
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:50011
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:55525
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:60702
+control: lost connection to [::1]:9002: no heartbeat for 1000 ms
+peer [::1]:9002: DISCONNECTED  (1/2 peers connected)
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+recovery: sent 1 entry to 5d464f8d10c03f04
+discovery: [::1]:9004 joined, cluster now has 4 nodes
+peer [::1]:9004: CONNECTED  (3/3 peers connected)
+recovery: sent 1 entry to 6deb943d0331fb4d
+GET student101: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:39149
+GET alice: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:35758
+GET course123: primary is [::1]:9003, forwarding
+relaying GET_RESPONSE OK to [::1]:40521
+GET growth-3: primary is [::1]:9004, forwarding
+relaying GET_RESPONSE OK to [::1]:51522
+
+signal 15 (Terminated): shutting down
+stopped cleanly (4 keys stored on this node)

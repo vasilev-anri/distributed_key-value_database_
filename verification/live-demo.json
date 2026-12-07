@@ -1,0 +1,249 @@
+{
+  "started_at": "2026-11-21T11:40:26.157698+00:00",
+  "mode": "real C++ nodes, real UDP/TCP sockets and OpenDHT",
+  "checks": [
+    {
+      "name": "Three nodes discovered each other",
+      "passed": true,
+      "details": [
+        {
+          "node_id": "bc1a4cd7bb26658f",
+          "local_keys": 0,
+          "replication_factor": 2,
+          "nodes": [
+            {
+              "id": "bc1a4cd7bb26658f",
+              "address": "[::1]:9001",
+              "state": 0
+            },
+            {
+              "id": "f1dc4db431c88ced",
+              "address": "[::1]:9003",
+              "state": 1
+            },
+            {
+              "id": "5d464f8d10c03f04",
+              "address": "[::1]:9002",
+              "state": 1
+            }
+          ]
+        },
+        {
+          "node_id": "5d464f8d10c03f04",
+          "local_keys": 0,
+          "replication_factor": 2,
+          "nodes": [
+            {
+              "id": "5d464f8d10c03f04",
+              "address": "[::1]:9002",
+              "state": 0
+            },
+            {
+              "id": "bc1a4cd7bb26658f",
+              "address": "[::1]:9001",
+              "state": 1
+            },
+            {
+              "id": "f1dc4db431c88ced",
+              "address": "[::1]:9003",
+              "state": 1
+            }
+          ]
+        },
+        {
+          "node_id": "f1dc4db431c88ced",
+          "local_keys": 0,
+          "replication_factor": 2,
+          "nodes": [
+            {
+              "id": "f1dc4db431c88ced",
+              "address": "[::1]:9003",
+              "state": 0
+            },
+            {
+              "id": "bc1a4cd7bb26658f",
+              "address": "[::1]:9001",
+              "state": 1
+            },
+            {
+              "id": "5d464f8d10c03f04",
+              "address": "[::1]:9002",
+              "state": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Writes have two copies and reads work through all three nodes",
+      "passed": true,
+      "details": {
+        "hash": "d052bd44fbe67b41",
+        "nodes": [
+          {
+            "id": "f1dc4db431c88ced",
+            "address": "[::1]:9003",
+            "state": 1
+          },
+          {
+            "id": "bc1a4cd7bb26658f",
+            "address": "[::1]:9001",
+            "state": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "Updates and deletion are visible through every node",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Kotlin client and Swing actions checked against the real three-node cluster",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Reads survive primary failure; affected write returns UNAVAILABLE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Restarted primary recovered its data; deleted records remain deleted",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Heartbeats detected a frozen node",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Unfrozen node reconnected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Fourth peer joined and recovered pre-existing records it now owns",
+      "passed": true,
+      "details": {
+        "new_node_id": "6deb943d0331fb4d",
+        "assigned_keys": [
+          "growth-3"
+        ]
+      }
+    }
+  ],
+  "final_cluster": [
+    {
+      "node_id": "bc1a4cd7bb26658f",
+      "local_keys": 4,
+      "replication_factor": 2,
+      "nodes": [
+        {
+          "id": "bc1a4cd7bb26658f",
+          "address": "[::1]:9001",
+          "state": 0
+        },
+        {
+          "id": "f1dc4db431c88ced",
+          "address": "[::1]:9003",
+          "state": 1
+        },
+        {
+          "id": "5d464f8d10c03f04",
+          "address": "[::1]:9002",
+          "state": 1
+        },
+        {
+          "id": "6deb943d0331fb4d",
+          "address": "[::1]:9004",
+          "state": 1
+        }
+      ]
+    },
+    {
+      "node_id": "5d464f8d10c03f04",
+      "local_keys": 1,
+      "replication_factor": 2,
+      "nodes": [
+        {
+          "id": "5d464f8d10c03f04",
+          "address": "[::1]:9002",
+          "state": 0
+        },
+        {
+          "id": "bc1a4cd7bb26658f",
+          "address": "[::1]:9001",
+          "state": 1
+        },
+        {
+          "id": "f1dc4db431c88ced",
+          "address": "[::1]:9003",
+          "state": 1
+        },
+        {
+          "id": "6deb943d0331fb4d",
+          "address": "[::1]:9004",
+          "state": 1
+        }
+      ]
+    },
+    {
+      "node_id": "f1dc4db431c88ced",
+      "local_keys": 3,
+      "replication_factor": 2,
+      "nodes": [
+        {
+          "id": "f1dc4db431c88ced",
+          "address": "[::1]:9003",
+          "state": 0
+        },
+        {
+          "id": "bc1a4cd7bb26658f",
+          "address": "[::1]:9001",
+          "state": 1
+        },
+        {
+          "id": "5d464f8d10c03f04",
+          "address": "[::1]:9002",
+          "state": 1
+        },
+        {
+          "id": "6deb943d0331fb4d",
+          "address": "[::1]:9004",
+          "state": 1
+        }
+      ]
+    },
+    {
+      "node_id": "6deb943d0331fb4d",
+      "local_keys": 1,
+      "replication_factor": 2,
+      "nodes": [
+        {
+          "id": "6deb943d0331fb4d",
+          "address": "[::1]:9004",
+          "state": 0
+        },
+        {
+          "id": "bc1a4cd7bb26658f",
+          "address": "[::1]:9001",
+          "state": 1
+        },
+        {
+          "id": "5d464f8d10c03f04",
+          "address": "[::1]:9002",
+          "state": 1
+        },
+        {
+          "id": "f1dc4db431c88ced",
+          "address": "[::1]:9003",
+          "state": 1
+        }
+      ]
+    }
+  ],
+  "passed": true,
+  "duration_seconds": 24.416
+}

@@ -1,0 +1,333 @@
+discovery: OpenDHT on UDP port 4003, cluster "kvdb-live-1c883a788fc1", bootstrapping from [::1]:4001
+k_v_db node [::1]:9003 (id f1dc4db431c88ced)
+cluster of 1 node(s):
+  f1dc4db431c88ced  [::1]:9003  (self)
+replication factor 2, heartbeat every 250 ms, peer down after 1000 ms
+discovery: [::1]:9001 joined, cluster now has 2 nodes
+peer [::1]:9001: CONNECTED  (1/1 peers connected)
+discovery: [::1]:9002 joined, cluster now has 3 nodes
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+PUT student101: local OK, replica confirmed -> OK
+PUT alice: local OK, replica confirmed -> OK
+REPLICA_PUT bob from 5d464f8d10c03f04: OK
+PUT course123: local OK, replica confirmed -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:51835
+GET course123: local -> OK
+PUT student101: local OK, replica confirmed -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:48223
+GET course123: local -> OK
+DELETE bob: primary is [::1]:9002, forwarding
+REPLICA_DELETE bob from 5d464f8d10c03f04: OK
+relaying DELETE_RESPONSE OK to [::1]:33904
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:35144
+discovery: OpenDHT on UDP port 4003, cluster "kvdb-live-1c883a788fc1", bootstrapping from [::1]:4001
+k_v_db node [::1]:9003 (id f1dc4db431c88ced)
+cluster of 1 node(s):
+  f1dc4db431c88ced  [::1]:9003  (self)
+replication factor 2, heartbeat every 250 ms, peer down after 1000 ms
+discovery: [::1]:9001 joined, cluster now has 2 nodes
+discovery: [::1]:9002 joined, cluster now has 3 nodes
+peer [::1]:9001: CONNECTED  (1/2 peers connected)
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+recovery: REPLICA_PUT course123 from bc1a4cd7bb26658f applied
+recovery: REPLICA_PUT alice from bc1a4cd7bb26658f applied
+recovery: REPLICA_PUT student101 from bc1a4cd7bb26658f applied
+recovery: REPLICA_DELETE bob from 5d464f8d10c03f04 applied
+GET student101: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:56544
+discovery: [::1]:9004 joined, cluster now has 4 nodes
+peer [::1]:9004: CONNECTED  (3/3 peers connected)
+recovery: sent 1 entry to 6deb943d0331fb4d
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+
+signal 15 (Terminated): shutting down
+stopped cleanly (3 keys stored on this node)
+discovery: OpenDHT on UDP port 4003, cluster "kvdb-live-e9c044a4ba46", bootstrapping from [::1]:4001
+k_v_db node [::1]:9003 (id f1dc4db431c88ced)
+cluster of 1 node(s):
+  f1dc4db431c88ced  [::1]:9003  (self)
+replication factor 2, heartbeat every 250 ms, peer down after 1000 ms
+discovery: [::1]:9001 joined, cluster now has 2 nodes
+discovery: [::1]:9002 joined, cluster now has 3 nodes
+peer [::1]:9001: CONNECTED  (1/2 peers connected)
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+PUT student101: local OK, replica confirmed -> OK
+PUT alice: local OK, replica confirmed -> OK
+REPLICA_PUT bob from 5d464f8d10c03f04: OK
+PUT course123: local OK, replica confirmed -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:43178
+GET course123: local -> OK
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:50757
+PUT student101: local OK, replica confirmed -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:39907
+GET course123: local -> OK
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:42286
+DELETE bob: primary is [::1]:9002, forwarding
+REPLICA_DELETE bob from 5d464f8d10c03f04: OK
+relaying DELETE_RESPONSE OK to [::1]:60036
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:49012
+GET kotlin-network-5237650737454: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:53156
+PUT kotlin-network-5237650737454: primary is [::1]:9002, forwarding
+relaying PUT_RESPONSE OK to [::1]:39905
+GET kotlin-network-5237650737454: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:50347
+REPLICA_PUT kotlin-interface-demo from 5d464f8d10c03f04: OK
+GET kotlin-interface-demo: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:55061
+REPLICA_DELETE kotlin-interface-demo from 5d464f8d10c03f04: OK
+REPLICA_PUT team-check-16b334cf0879 from 5d464f8d10c03f04: OK
+GET team-check-16b334cf0879: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:49077
+PUT team-check-16b334cf0879: primary is [::1]:9002, forwarding
+REPLICA_PUT team-check-16b334cf0879 from 5d464f8d10c03f04: OK
+relaying PUT_RESPONSE OK to [::1]:59489
+GET team-check-16b334cf0879: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:43278
+REPLICA_DELETE team-check-16b334cf0879 from 5d464f8d10c03f04: OK
+GET team-check-16b334cf0879: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:43104
+discovery: OpenDHT on UDP port 4003, cluster "kvdb-live-e9c044a4ba46", bootstrapping from [::1]:4001
+k_v_db node [::1]:9003 (id f1dc4db431c88ced)
+cluster of 1 node(s):
+  f1dc4db431c88ced  [::1]:9003  (self)
+replication factor 2, heartbeat every 250 ms, peer down after 1000 ms
+discovery: [::1]:9001 joined, cluster now has 2 nodes
+discovery: [::1]:9002 joined, cluster now has 3 nodes
+peer [::1]:9001: CONNECTED  (1/2 peers connected)
+recovery: REPLICA_PUT course123 from bc1a4cd7bb26658f applied
+recovery: REPLICA_PUT alice from bc1a4cd7bb26658f applied
+recovery: REPLICA_PUT student101 from bc1a4cd7bb26658f applied
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+recovery: REPLICA_DELETE team-check-16b334cf0879 from 5d464f8d10c03f04 applied
+recovery: REPLICA_DELETE kotlin-interface-demo from 5d464f8d10c03f04 applied
+recovery: REPLICA_DELETE bob from 5d464f8d10c03f04 applied
+GET student101: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:47559
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:44750
+control: lost connection to [::1]:9002: no heartbeat for 1000 ms
+peer [::1]:9002: DISCONNECTED  (1/2 peers connected)
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+recovery: sent 3 entries to 5d464f8d10c03f04
+discovery: [::1]:9004 joined, cluster now has 4 nodes
+peer [::1]:9004: CONNECTED  (3/3 peers connected)
+recovery: sent 3 entries to 6deb943d0331fb4d
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET growth-3: primary is [::1]:9004, forwarding
+relaying GET_RESPONSE OK to [::1]:54204
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+
+signal 15 (Terminated): shutting down
+stopped cleanly (3 keys stored on this node)
+discovery: OpenDHT on UDP port 4003, cluster "kvdb-live-0b4672213b1f", bootstrapping from [::1]:4001
+k_v_db node [::1]:9003 (id f1dc4db431c88ced)
+cluster of 1 node(s):
+  f1dc4db431c88ced  [::1]:9003  (self)
+replication factor 2, heartbeat every 250 ms, peer down after 1000 ms
+discovery: [::1]:9001 joined, cluster now has 2 nodes
+peer [::1]:9001: CONNECTED  (1/1 peers connected)
+discovery: [::1]:9002 joined, cluster now has 3 nodes
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+PUT student101: local OK, replica confirmed -> OK
+PUT alice: local OK, replica confirmed -> OK
+REPLICA_PUT bob from 5d464f8d10c03f04: OK
+PUT course123: local OK, replica confirmed -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:41014
+GET course123: local -> OK
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:46734
+PUT student101: local OK, replica confirmed -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:51079
+GET course123: local -> OK
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:40242
+DELETE bob: primary is [::1]:9002, forwarding
+REPLICA_DELETE bob from 5d464f8d10c03f04: OK
+relaying DELETE_RESPONSE OK to [::1]:48532
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:51329
+REPLICA_PUT kotlin-network-5461725376903 from 5d464f8d10c03f04: OK
+GET kotlin-network-5461725376903: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:54996
+PUT kotlin-network-5461725376903: primary is [::1]:9002, forwarding
+REPLICA_PUT kotlin-network-5461725376903 from 5d464f8d10c03f04: OK
+relaying PUT_RESPONSE OK to [::1]:47866
+REPLICA_DELETE kotlin-network-5461725376903 from 5d464f8d10c03f04: OK
+GET kotlin-network-5461725376903: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:55746
+REPLICA_PUT kotlin-interface-demo from 5d464f8d10c03f04: OK
+GET kotlin-interface-demo: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:48059
+REPLICA_DELETE kotlin-interface-demo from 5d464f8d10c03f04: OK
+PUT team-check-a8ef170a6f54: local OK, replica confirmed -> OK
+GET team-check-a8ef170a6f54: local -> OK
+GET team-check-a8ef170a6f54: local -> OK
+GET team-check-a8ef170a6f54: local -> OK
+PUT team-check-a8ef170a6f54: local OK, replica confirmed -> OK
+GET team-check-a8ef170a6f54: local -> OK
+GET team-check-a8ef170a6f54: local -> OK
+GET team-check-a8ef170a6f54: local -> OK
+DELETE team-check-a8ef170a6f54: local OK, replica confirmed -> OK
+GET team-check-a8ef170a6f54: local -> NOT_FOUND
+GET team-check-a8ef170a6f54: local -> NOT_FOUND
+GET team-check-a8ef170a6f54: local -> NOT_FOUND
+discovery: OpenDHT on UDP port 4003, cluster "kvdb-live-0b4672213b1f", bootstrapping from [::1]:4001
+k_v_db node [::1]:9003 (id f1dc4db431c88ced)
+cluster of 1 node(s):
+  f1dc4db431c88ced  [::1]:9003  (self)
+replication factor 2, heartbeat every 250 ms, peer down after 1000 ms
+discovery: [::1]:9001 joined, cluster now has 2 nodes
+discovery: [::1]:9002 joined, cluster now has 3 nodes
+peer [::1]:9001: CONNECTED  (1/2 peers connected)
+peer [::1]:9002: CONNECTED  (2/2 peers connected)
+recovery: REPLICA_DELETE team-check-a8ef170a6f54 from bc1a4cd7bb26658f applied
+recovery: REPLICA_PUT course123 from bc1a4cd7bb26658f applied
+recovery: REPLICA_PUT alice from bc1a4cd7bb26658f applied
+recovery: REPLICA_PUT student101 from bc1a4cd7bb26658f applied
+recovery: REPLICA_DELETE kotlin-interface-demo from 5d464f8d10c03f04 applied
+recovery: REPLICA_DELETE kotlin-network-5461725376903 from 5d464f8d10c03f04 applied
+recovery: REPLICA_DELETE bob from 5d464f8d10c03f04 applied
+GET student101: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET growth-3: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE OK to [::1]:51749
+GET bob: primary is [::1]:9002, forwarding
+relaying GET_RESPONSE NOT_FOUND to [::1]:49899
+control: rejected connection from [::1]:59566: Permission denied
+discovery: [::1]:9004 joined, cluster now has 4 nodes
+peer [::1]:9004: CONNECTED  (3/3 peers connected)
+recovery: sent 3 entries to 6deb943d0331fb4d
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+GET growth-3: primary is [::1]:9004, forwarding
+relaying GET_RESPONSE OK to [::1]:54903
+GET student101: local -> OK
+GET alice: local -> OK
+GET course123: local -> OK
+
+signal 15 (Terminated): shutting down
+stopped cleanly (3 keys stored on this node)

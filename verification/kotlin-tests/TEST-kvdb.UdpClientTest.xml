@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="kvdb.UdpClientTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-21T11:40:47.636Z" hostname="f5adaff24452" time="0.313">
+  <properties/>
+  <testcase name="connection settings handle bracketed IPv6 and reject invalid ranges()" classname="kvdb.UdpClientTest" time="0.001"/>
+  <testcase name="a silent server produces a bounded timeout()" classname="kvdb.UdpClientTest" time="0.203"/>
+  <testcase name="closing client cancels active receive()" classname="kvdb.UdpClientTest" time="0.002"/>
+  <testcase name="client ignores wrong IDs types and malformed datagrams()" classname="kvdb.UdpClientTest" time="0.002"/>
+  <testcase name="retry reuses identical bytes and IDs()" classname="kvdb.UdpClientTest" time="0.103"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,63 @@
+
+=== 1. Independent nodes discover each other ===
+Each process has its own store. OpenDHT introduces peers; there is no central database server.
+Node 1: [::1]:9001, PID 6
+Node 2: [::1]:9002, PID 9
+Node 3: [::1]:9003, PID 10
+PASS: Three nodes discovered each other
+Open the Kotlin interface at host ::1, port 9001.
+
+=== 2. PUT, GET, update, LOCATE and DELETE ===
+Inspect these demo records with GET/LOCATE in Kotlin. Use a different key for extra manual writes.
+PASS: Writes have two copies and reads work through all three nodes
+PASS: Updates and deletion are visible through every node
+
+=== 3. Kotlin interface against the real cluster ===
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djava.awt.headless=true
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :processResources NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :compileKotlin
+> Task :compileJava NO-SOURCE
+> Task :classes UP-TO-DATE
+> Task :fatJar
+> Task :jar
+> Task :compileTestKotlin
+> Task :compileTestJava NO-SOURCE
+> Task :testClasses UP-TO-DATE
+
+> Task :test
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djava.awt.headless=true
+
+BUILD SUCCESSFUL in 21s
+5 actionable tasks: 5 executed
+PASS: Every team peer reports every other peer as connected
+PASS: A value written through one computer is readable through every computer
+PASS: LOCATE reports two responsible peer nodes
+PASS: An update through another computer is visible to all peers
+PASS: Deletion is visible through every peer
+Evidence: /workspace/scratch/3935f0fd8b0e/peer-verification.json
+PASS: Kotlin client and Swing actions checked against the real three-node cluster
+
+=== 4. Crash the primary; read the surviving copy ===
+The primary is chosen from LOCATE, not hard-coded. Affected writes are expected to be refused.
+Crashing node 3 with SIGKILL. Continue through node 2.
+PASS: Reads survive primary failure; affected write returns UNAVAILABLE
+
+=== 5. Restart the empty node and recover its records ===
+Node 3: [::1]:9003, PID 302
+PASS: Restarted primary recovered its data; deleted records remain deleted
+
+=== 6. Freeze a node without closing its sockets ===
+This checks heartbeat detection rather than relying only on a closed TCP connection.
+PASS: Heartbeats detected a frozen node
+PASS: Unfrozen node reconnected
+
+=== 7. A fourth peer joins the running system ===
+Existing peers discover it and synchronize the records it is now responsible for.
+Node 4: [::1]:9004, PID 306
+PASS: Fourth peer joined and recovered pre-existing records it now owns
+
+Evidence: /workspace/scratch/3935f0fd8b0e/live-verification/verification.json

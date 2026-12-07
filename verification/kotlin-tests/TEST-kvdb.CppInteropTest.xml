@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="kvdb.CppInteropTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-21T11:40:46.017Z" hostname="f5adaff24452" time="0.857">
+  <properties/>
+  <testcase name="Swing screen connects and performs PUT GET LOCATE without blocking UI()" classname="kvdb.CppInteropTest" time="0.848"/>
+  <testcase name="Kotlin round trips all five operations with actual C++ handlers()" classname="kvdb.CppInteropTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

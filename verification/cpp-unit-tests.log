@@ -1,0 +1,293 @@
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 124 tests from 13 test suites.
+[----------] Global test environment set-up.
+[----------] 10 tests from UniqueFD
+[ RUN      ] UniqueFD.DefaultConstructedIsInvalid
+[       OK ] UniqueFD.DefaultConstructedIsInvalid (0 ms)
+[ RUN      ] UniqueFD.WrapsDescriptor
+[       OK ] UniqueFD.WrapsDescriptor (0 ms)
+[ RUN      ] UniqueFD.DestructorClosesDescriptor
+[       OK ] UniqueFD.DestructorClosesDescriptor (0 ms)
+[ RUN      ] UniqueFD.MoveConstructorTransfersOwnership
+[       OK ] UniqueFD.MoveConstructorTransfersOwnership (0 ms)
+[ RUN      ] UniqueFD.MoveAssignmentClosesOldAndTakesNew
+[       OK ] UniqueFD.MoveAssignmentClosesOldAndTakesNew (0 ms)
+[ RUN      ] UniqueFD.SelfMoveAssignmentKeepsDescriptor
+[       OK ] UniqueFD.SelfMoveAssignmentKeepsDescriptor (0 ms)
+[ RUN      ] UniqueFD.ReleaseGivesUpOwnershipWithoutClosing
+[       OK ] UniqueFD.ReleaseGivesUpOwnershipWithoutClosing (0 ms)
+[ RUN      ] UniqueFD.ResetWithoutArgumentCloses
+[       OK ] UniqueFD.ResetWithoutArgumentCloses (0 ms)
+[ RUN      ] UniqueFD.ResetWithNewDescriptorClosesOld
+[       OK ] UniqueFD.ResetWithNewDescriptorClosesOld (0 ms)
+[ RUN      ] UniqueFD.ResetWithSameDescriptorDoesNotClose
+[       OK ] UniqueFD.ResetWithSameDescriptorDoesNotClose (0 ms)
+[----------] 10 tests from UniqueFD (0 ms total)
+
+[----------] 2 tests from ByteIO
+[ RUN      ] ByteIO.WritesBigEndian
+[       OK ] ByteIO.WritesBigEndian (0 ms)
+[ RUN      ] ByteIO.ReaderNeverReadsPastEnd
+[       OK ] ByteIO.ReaderNeverReadsPastEnd (0 ms)
+[----------] 2 tests from ByteIO (0 ms total)
+
+[----------] 26 tests from Codec
+[ RUN      ] Codec.HeaderStartsWithMagicAndHasFixedSize
+[       OK ] Codec.HeaderStartsWithMagicAndHasFixedSize (0 ms)
+[ RUN      ] Codec.PutRequestRoundTrip
+[       OK ] Codec.PutRequestRoundTrip (0 ms)
+[ RUN      ] Codec.GetResponseWithStatusAndValue
+[       OK ] Codec.GetResponseWithStatusAndValue (0 ms)
+[ RUN      ] Codec.NotFoundResponseHasNoPayload
+[       OK ] Codec.NotFoundResponseHasNoPayload (0 ms)
+[ RUN      ] Codec.ForwardedFlagSurvivesRoundTrip
+[       OK ] Codec.ForwardedFlagSurvivesRoundTrip (0 ms)
+[ RUN      ] Codec.HelloRoundTrip
+[       OK ] Codec.HelloRoundTrip (0 ms)
+[ RUN      ] Codec.LargestPutFitsInOneDatagram
+[       OK ] Codec.LargestPutFitsInOneDatagram (0 ms)
+[ RUN      ] Codec.EncodingOversizedKeyThrows
+[       OK ] Codec.EncodingOversizedKeyThrows (0 ms)
+[ RUN      ] Codec.TcpWaitsForEveryMissingByte
+[       OK ] Codec.TcpWaitsForEveryMissingByte (0 ms)
+[ RUN      ] Codec.TcpParsesTwoMessagesFromOneBuffer
+[       OK ] Codec.TcpParsesTwoMessagesFromOneBuffer (0 ms)
+[ RUN      ] Codec.RejectsBadMagicImmediately
+[       OK ] Codec.RejectsBadMagicImmediately (0 ms)
+[ RUN      ] Codec.RejectsWrongVersion
+[       OK ] Codec.RejectsWrongVersion (0 ms)
+[ RUN      ] Codec.RejectsUnknownType
+[       OK ] Codec.RejectsUnknownType (0 ms)
+[ RUN      ] Codec.RejectsInvalidStatus
+[       OK ] Codec.RejectsInvalidStatus (0 ms)
+[ RUN      ] Codec.RejectsHugeLengthFromHeaderAlone
+[       OK ] Codec.RejectsHugeLengthFromHeaderAlone (0 ms)
+[ RUN      ] Codec.DatagramMustNotBeTruncated
+[       OK ] Codec.DatagramMustNotBeTruncated (0 ms)
+[ RUN      ] Codec.DatagramMustNotHaveTrailingBytes
+[       OK ] Codec.DatagramMustNotHaveTrailingBytes (0 ms)
+[ RUN      ] Codec.PayloadWithTrailingBytesIsMalformed
+[       OK ] Codec.PayloadWithTrailingBytesIsMalformed (0 ms)
+[ RUN      ] Codec.PayloadLengthLargerThanDataIsMalformed
+[       OK ] Codec.PayloadLengthLargerThanDataIsMalformed (0 ms)
+[ RUN      ] Codec.OversizedKeyIsRejectedWhenDecoding
+[       OK ] Codec.OversizedKeyIsRejectedWhenDecoding (0 ms)
+[ RUN      ] Codec.StatusRoundTrip
+[       OK ] Codec.StatusRoundTrip (0 ms)
+[ RUN      ] Codec.LocateRoundTrip
+[       OK ] Codec.LocateRoundTrip (0 ms)
+[ RUN      ] Codec.LargestStatusFitsInOneDatagram
+[       OK ] Codec.LargestStatusFitsInOneDatagram (0 ms)
+[ RUN      ] Codec.StatusWithInvalidNodeStateIsMalformed
+[       OK ] Codec.StatusWithInvalidNodeStateIsMalformed (0 ms)
+[ RUN      ] Codec.StatusWithTruncatedNodeListIsMalformed
+[       OK ] Codec.StatusWithTruncatedNodeListIsMalformed (0 ms)
+[ RUN      ] Codec.ReplicaPayloadsCarryTheVersion
+[       OK ] Codec.ReplicaPayloadsCarryTheVersion (0 ms)
+[----------] 26 tests from Codec (0 ms total)
+
+[----------] 11 tests from KeyValueStore
+[ RUN      ] KeyValueStore.GetMissingKeyReturnsNothing
+[       OK ] KeyValueStore.GetMissingKeyReturnsNothing (0 ms)
+[ RUN      ] KeyValueStore.PutThenGet
+[       OK ] KeyValueStore.PutThenGet (0 ms)
+[ RUN      ] KeyValueStore.PutOverwritesExistingValue
+[       OK ] KeyValueStore.PutOverwritesExistingValue (0 ms)
+[ RUN      ] KeyValueStore.RemoveReportsWhetherKeyExisted
+[       OK ] KeyValueStore.RemoveReportsWhetherKeyExisted (0 ms)
+[ RUN      ] KeyValueStore.ValuesMayContainAnyBytes
+[       OK ] KeyValueStore.ValuesMayContainAnyBytes (0 ms)
+[ RUN      ] KeyValueStore.EveryWriteGetsAHigherVersion
+[       OK ] KeyValueStore.EveryWriteGetsAHigherVersion (0 ms)
+[ RUN      ] KeyValueStore.DeleteLeavesAnInvisibleTombstone
+[       OK ] KeyValueStore.DeleteLeavesAnInvisibleTombstone (0 ms)
+[ RUN      ] KeyValueStore.DeletingAMissingKeyStillRecordsTheDelete
+[       OK ] KeyValueStore.DeletingAMissingKeyStillRecordsTheDelete (0 ms)
+[ RUN      ] KeyValueStore.ApplyKeepsTheNewerVersion
+[       OK ] KeyValueStore.ApplyKeepsTheNewerVersion (0 ms)
+[ RUN      ] KeyValueStore.NewerTombstoneBeatsValueAndOlderValueLosesToTombstone
+[       OK ] KeyValueStore.NewerTombstoneBeatsValueAndOlderValueLosesToTombstone (0 ms)
+[ RUN      ] KeyValueStore.LocalWritesAfterApplyGetHigherVersions
+[       OK ] KeyValueStore.LocalWritesAfterApplyGetHigherVersions (0 ms)
+[----------] 11 tests from KeyValueStore (0 ms total)
+
+[----------] 8 tests from RequestHandlerTest
+[ RUN      ] RequestHandlerTest.PutThenGetReturnsValue
+[       OK ] RequestHandlerTest.PutThenGetReturnsValue (0 ms)
+[ RUN      ] RequestHandlerTest.ResponseCopiesRequestIdentity
+[       OK ] RequestHandlerTest.ResponseCopiesRequestIdentity (0 ms)
+[ RUN      ] RequestHandlerTest.GetMissingKeyIsNotFound
+[       OK ] RequestHandlerTest.GetMissingKeyIsNotFound (0 ms)
+[ RUN      ] RequestHandlerTest.PutOverwrites
+[       OK ] RequestHandlerTest.PutOverwrites (0 ms)
+[ RUN      ] RequestHandlerTest.DeleteRemovesKey
+[       OK ] RequestHandlerTest.DeleteRemovesKey (0 ms)
+[ RUN      ] RequestHandlerTest.MalformedPayloadIsInvalidRequest
+[       OK ] RequestHandlerTest.MalformedPayloadIsInvalidRequest (0 ms)
+[ RUN      ] RequestHandlerTest.OversizedValueIsReported
+[       OK ] RequestHandlerTest.OversizedValueIsReported (0 ms)
+[ RUN      ] RequestHandlerTest.NonRequestMessagesAreIgnored
+[       OK ] RequestHandlerTest.NonRequestMessagesAreIgnored (0 ms)
+[----------] 8 tests from RequestHandlerTest (0 ms total)
+
+[----------] 2 tests from Hash
+[ RUN      ] Hash.Fnv1aMatchesReferenceValues
+[       OK ] Hash.Fnv1aMatchesReferenceValues (0 ms)
+[ RUN      ] Hash.IsDeterministicAndSpreads
+[       OK ] Hash.IsDeterministicAndSpreads (0 ms)
+[----------] 2 tests from Hash (0 ms total)
+
+[----------] 8 tests from Membership
+[ RUN      ] Membership.NodeIdComesFromCanonicalAddress
+[       OK ] Membership.NodeIdComesFromCanonicalAddress (0 ms)
+[ RUN      ] Membership.RejectsDuplicateNodes
+[       OK ] Membership.RejectsDuplicateNodes (0 ms)
+[ RUN      ] Membership.ClosestNodeUsesXorDistance
+[       OK ] Membership.ClosestNodeUsesXorDistance (0 ms)
+[ RUN      ] Membership.AllNodesAgreeOnOwners
+[       OK ] Membership.AllNodesAgreeOnOwners (0 ms)
+[ RUN      ] Membership.KeysSpreadOverAllNodes
+[       OK ] Membership.KeysSpreadOverAllNodes (0 ms)
+[ RUN      ] Membership.ReplicaSetIsTheClosestNodesInOrder
+[       OK ] Membership.ReplicaSetIsTheClosestNodesInOrder (0 ms)
+[ RUN      ] Membership.AllNodesAgreeOnReplicaSets
+[       OK ] Membership.AllNodesAgreeOnReplicaSets (0 ms)
+[ RUN      ] Membership.SmallClusterHasFewerReplicas
+[       OK ] Membership.SmallClusterHasFewerReplicas (0 ms)
+[----------] 8 tests from Membership (0 ms total)
+
+[----------] 28 tests from ClusterTest
+[ RUN      ] ClusterTest.RequestToOwnerIsHandledLocally
+[       OK ] ClusterTest.RequestToOwnerIsHandledLocally (0 ms)
+[ RUN      ] ClusterTest.PutThroughNonOwnerLandsOnOwner
+[       OK ] ClusterTest.PutThroughNonOwnerLandsOnOwner (0 ms)
+[ RUN      ] ClusterTest.AnyNodeCanReadAnyKey
+[       OK ] ClusterTest.AnyNodeCanReadAnyKey (0 ms)
+[ RUN      ] ClusterTest.ForwardedRequestIsNeverForwardedAgain
+[       OK ] ClusterTest.ForwardedRequestIsNeverForwardedAgain (0 ms)
+[ RUN      ] ClusterTest.ForwardedWriteToReplicaIsRefused
+[       OK ] ClusterTest.ForwardedWriteToReplicaIsRefused (0 ms)
+[ RUN      ] ClusterTest.ForwardedReadToReplicaIsServed
+[       OK ] ClusterTest.ForwardedReadToReplicaIsServed (0 ms)
+[ RUN      ] ClusterTest.DeadOwnerGivesUnavailableAfterTimeout
+[       OK ] ClusterTest.DeadOwnerGivesUnavailableAfterTimeout (20 ms)
+[ RUN      ] ClusterTest.ClientRetryIsNotForwardedTwice
+[       OK ] ClusterTest.ClientRetryIsNotForwardedTwice (0 ms)
+[ RUN      ] ClusterTest.ResponseFromWrongNodeIsIgnored
+[       OK ] ClusterTest.ResponseFromWrongNodeIsIgnored (0 ms)
+[ RUN      ] ClusterTest.InvalidDatagramsAreDropped
+[       OK ] ClusterTest.InvalidDatagramsAreDropped (0 ms)
+[ RUN      ] ClusterTest.PutIsStoredOnPrimaryAndReplica
+[       OK ] ClusterTest.PutIsStoredOnPrimaryAndReplica (0 ms)
+[ RUN      ] ClusterTest.DeleteRemovesBothCopies
+[       OK ] ClusterTest.DeleteRemovesBothCopies (0 ms)
+[ RUN      ] ClusterTest.ReadSurvivesDeadPrimary
+[       OK ] ClusterTest.ReadSurvivesDeadPrimary (20 ms)
+[ RUN      ] ClusterTest.KnownDeadPrimaryIsSkippedForReads
+[       OK ] ClusterTest.KnownDeadPrimaryIsSkippedForReads (0 ms)
+[ RUN      ] ClusterTest.ReplicaAnswersFromItsOwnStoreWhenPrimaryKnownDown
+[       OK ] ClusterTest.ReplicaAnswersFromItsOwnStoreWhenPrimaryKnownDown (0 ms)
+[ RUN      ] ClusterTest.WriteToKnownDeadPrimaryFailsFast
+[       OK ] ClusterTest.WriteToKnownDeadPrimaryFailsFast (0 ms)
+[ RUN      ] ClusterTest.DisconnectedReplicaGivesReplicationFailed
+[       OK ] ClusterTest.DisconnectedReplicaGivesReplicationFailed (0 ms)
+[ RUN      ] ClusterTest.SilentReplicaGivesReplicationFailedAfterTimeout
+[       OK ] ClusterTest.SilentReplicaGivesReplicationFailedAfterTimeout (10 ms)
+[ RUN      ] ClusterTest.ReplicaRejectsKeysItIsNotResponsibleFor
+[       OK ] ClusterTest.ReplicaRejectsKeysItIsNotResponsibleFor (0 ms)
+[ RUN      ] ClusterTest.RetriedDeleteGetsTheSameAnswer
+[       OK ] ClusterTest.RetriedDeleteGetsTheSameAnswer (0 ms)
+[ RUN      ] ClusterTest.RetryWhileReplicatingIsNotExecutedTwice
+[       OK ] ClusterTest.RetryWhileReplicatingIsNotExecutedTwice (0 ms)
+[ RUN      ] ClusterTest.RestartedNodeGetsItsKeysBack
+[       OK ] ClusterTest.RestartedNodeGetsItsKeysBack (0 ms)
+[ RUN      ] ClusterTest.DivergedCopiesConvergeToTheNewestValue
+[       OK ] ClusterTest.DivergedCopiesConvergeToTheNewestValue (10 ms)
+[ RUN      ] ClusterTest.DeletedKeyIsNotResurrectedByAnOldCopy
+[       OK ] ClusterTest.DeletedKeyIsNotResurrectedByAnOldCopy (10 ms)
+[ RUN      ] ClusterTest.LargeSyncIsSentInBatches
+[       OK ] ClusterTest.LargeSyncIsSentInBatches (1 ms)
+[ RUN      ] ClusterTest.ReplicationAppliesOnlyNewerVersions
+[       OK ] ClusterTest.ReplicationAppliesOnlyNewerVersions (0 ms)
+[ RUN      ] ClusterTest.NewNodeReceivesTheKeysItNowOwns
+[       OK ] ClusterTest.NewNodeReceivesTheKeysItNowOwns (1 ms)
+[ RUN      ] ClusterTest.WritesAfterAJoinUseTheNewReplicaSets
+[       OK ] ClusterTest.WritesAfterAJoinUseTheNewReplicaSets (0 ms)
+[----------] 28 tests from ClusterTest (73 ms total)
+
+[----------] 11 tests from PeerSession
+[ RUN      ] PeerSession.HandshakeEstablishesBothSides
+[       OK ] PeerSession.HandshakeEstablishesBothSides (0 ms)
+[ RUN      ] PeerSession.MessagesAfterHandshakeAreDelivered
+[       OK ] PeerSession.MessagesAfterHandshakeAreDelivered (0 ms)
+[ RUN      ] PeerSession.HelloArrivingByteByByteStillWorks
+[       OK ] PeerSession.HelloArrivingByteByByteStillWorks (0 ms)
+[ RUN      ] PeerSession.CannotSendBeforeHandshake
+[       OK ] PeerSession.CannotSendBeforeHandshake (0 ms)
+[ RUN      ] PeerSession.UnknownPeerIsRejected
+[       OK ] PeerSession.UnknownPeerIsRejected (0 ms)
+[ RUN      ] PeerSession.PeerClaimingOurOwnIdIsRejected
+[       OK ] PeerSession.PeerClaimingOurOwnIdIsRejected (0 ms)
+[ RUN      ] PeerSession.FirstMessageMustBeHello
+[       OK ] PeerSession.FirstMessageMustBeHello (0 ms)
+[ RUN      ] PeerSession.WrongNodeAnsweringIsRejected
+[       OK ] PeerSession.WrongNodeAnsweringIsRejected (0 ms)
+[ RUN      ] PeerSession.GarbageClosesTheConnection
+[       OK ] PeerSession.GarbageClosesTheConnection (0 ms)
+[ RUN      ] PeerSession.SecondHelloIsAProtocolError
+[       OK ] PeerSession.SecondHelloIsAProtocolError (0 ms)
+[ RUN      ] PeerSession.NothingIsProcessedAfterClose
+[       OK ] PeerSession.NothingIsProcessedAfterClose (0 ms)
+[----------] 11 tests from PeerSession (0 ms total)
+
+[----------] 7 tests from Heartbeat
+[ RUN      ] Heartbeat.PingIsAnsweredWithPongAndResetsTheCount
+[       OK ] Heartbeat.PingIsAnsweredWithPongAndResetsTheCount (0 ms)
+[ RUN      ] Heartbeat.PongCarriesThePingsRequestId
+[       OK ] Heartbeat.PongCarriesThePingsRequestId (0 ms)
+[ RUN      ] Heartbeat.SilentPeerIsDeclaredDead
+[       OK ] Heartbeat.SilentPeerIsDeclaredDead (0 ms)
+[ RUN      ] Heartbeat.LatePongStillCountsAsAlive
+[       OK ] Heartbeat.LatePongStillCountsAsAlive (0 ms)
+[ RUN      ] Heartbeat.PongForAPingNeverSentIsIgnored
+[       OK ] Heartbeat.PongForAPingNeverSentIsIgnored (0 ms)
+[ RUN      ] Heartbeat.NothingIsSentBeforeTheHandshake
+[       OK ] Heartbeat.NothingIsSentBeforeTheHandshake (0 ms)
+[ RUN      ] Heartbeat.BothSidesCanMonitorEachOther
+[       OK ] Heartbeat.BothSidesCanMonitorEachOther (0 ms)
+[----------] 7 tests from Heartbeat (0 ms total)
+
+[----------] 4 tests from ResponseCache
+[ RUN      ] ResponseCache.FindsWhatWasInserted
+[       OK ] ResponseCache.FindsWhatWasInserted (0 ms)
+[ RUN      ] ResponseCache.SenderAndRequestIdBothMatter
+[       OK ] ResponseCache.SenderAndRequestIdBothMatter (0 ms)
+[ RUN      ] ResponseCache.ForgetsTheOldestWhenFull
+[       OK ] ResponseCache.ForgetsTheOldestWhenFull (0 ms)
+[ RUN      ] ResponseCache.ReinsertingDoesNotGrowIt
+[       OK ] ResponseCache.ReinsertingDoesNotGrowIt (0 ms)
+[----------] 4 tests from ResponseCache (0 ms total)
+
+[----------] 3 tests from TCPConnection
+[ RUN      ] TCPConnection.DeliversData
+[       OK ] TCPConnection.DeliversData (0 ms)
+[ RUN      ] TCPConnection.DataFollowedByFinIsDeliveredThenCloses
+[       OK ] TCPConnection.DataFollowedByFinIsDeliveredThenCloses (0 ms)
+[ RUN      ] TCPConnection.FinWithoutRdhupFlagIsStillNoticed
+[       OK ] TCPConnection.FinWithoutRdhupFlagIsStillNoticed (0 ms)
+[----------] 3 tests from TCPConnection (0 ms total)
+
+[----------] 4 tests from StatusServiceTest
+[ RUN      ] StatusServiceTest.StatusDescribesEveryNode
+[       OK ] StatusServiceTest.StatusDescribesEveryNode (0 ms)
+[ RUN      ] StatusServiceTest.LocateReturnsTheReplicaSetPrimaryFirst
+[       OK ] StatusServiceTest.LocateReturnsTheReplicaSetPrimaryFirst (0 ms)
+[ RUN      ] StatusServiceTest.LocateWithOversizedKeyIsRejected
+[       OK ] StatusServiceTest.LocateWithOversizedKeyIsRejected (0 ms)
+[ RUN      ] StatusServiceTest.OtherMessagesAreLeftToTheRouter
+[       OK ] StatusServiceTest.OtherMessagesAreLeftToTheRouter (0 ms)
+[----------] 4 tests from StatusServiceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 124 tests from 13 test suites ran. (75 ms total)
+[  PASSED  ] 124 tests.

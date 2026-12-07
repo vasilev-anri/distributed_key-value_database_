@@ -1,0 +1,123 @@
+{
+  "started_at": "2026-11-21T11:40:48.509346+00:00",
+  "peers": [
+    [
+      "::1",
+      9001
+    ],
+    [
+      "::1",
+      9002
+    ],
+    [
+      "::1",
+      9003
+    ]
+  ],
+  "checks": [
+    {
+      "name": "Every team peer reports every other peer as connected",
+      "passed": true
+    },
+    {
+      "name": "A value written through one computer is readable through every computer",
+      "passed": true
+    },
+    {
+      "name": "LOCATE reports two responsible peer nodes",
+      "passed": true
+    },
+    {
+      "name": "An update through another computer is visible to all peers",
+      "passed": true
+    },
+    {
+      "name": "Deletion is visible through every peer",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "snapshots": [
+    {
+      "node_id": "bc1a4cd7bb26658f",
+      "local_keys": 4,
+      "replication_factor": 2,
+      "nodes": [
+        {
+          "id": "bc1a4cd7bb26658f",
+          "address": "[::1]:9001",
+          "state": 0
+        },
+        {
+          "id": "f1dc4db431c88ced",
+          "address": "[::1]:9003",
+          "state": 1
+        },
+        {
+          "id": "5d464f8d10c03f04",
+          "address": "[::1]:9002",
+          "state": 1
+        }
+      ]
+    },
+    {
+      "node_id": "5d464f8d10c03f04",
+      "local_keys": 1,
+      "replication_factor": 2,
+      "nodes": [
+        {
+          "id": "5d464f8d10c03f04",
+          "address": "[::1]:9002",
+          "state": 0
+        },
+        {
+          "id": "bc1a4cd7bb26658f",
+          "address": "[::1]:9001",
+          "state": 1
+        },
+        {
+          "id": "f1dc4db431c88ced",
+          "address": "[::1]:9003",
+          "state": 1
+        }
+      ]
+    },
+    {
+      "node_id": "f1dc4db431c88ced",
+      "local_keys": 3,
+      "replication_factor": 2,
+      "nodes": [
+        {
+          "id": "f1dc4db431c88ced",
+          "address": "[::1]:9003",
+          "state": 0
+        },
+        {
+          "id": "bc1a4cd7bb26658f",
+          "address": "[::1]:9001",
+          "state": 1
+        },
+        {
+          "id": "5d464f8d10c03f04",
+          "address": "[::1]:9002",
+          "state": 1
+        }
+      ]
+    }
+  ],
+  "location": {
+    "hash": "f82e5b7bcd588d3a",
+    "nodes": [
+      {
+        "id": "f1dc4db431c88ced",
+        "address": "[::1]:9003",
+        "state": 1
+      },
+      {
+        "id": "bc1a4cd7bb26658f",
+        "address": "[::1]:9001",
+        "state": 0
+      }
+    ]
+  }
+}

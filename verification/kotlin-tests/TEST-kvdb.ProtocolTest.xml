@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="kvdb.ProtocolTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-11-21T11:40:47.605Z" hostname="f5adaff24452" time="0.03">
+  <properties/>
+  <testcase name="GET decodes arbitrary bytes and validates lengths()" classname="kvdb.ProtocolTest" time="0.007"/>
+  <testcase name="GET encodes the key without a value()" classname="kvdb.ProtocolTest" time="0.0"/>
+  <testcase name="response preserves full unsigned IDs()" classname="kvdb.ProtocolTest" time="0.001"/>
+  <testcase name="UTF8 lengths count bytes instead of characters()" classname="kvdb.ProtocolTest" time="0.001"/>
+  <testcase name="LOCATE retains primary then replica ordering()" classname="kvdb.ProtocolTest" time="0.001"/>
+  <testcase name="STATUS is header only()" classname="kvdb.ProtocolTest" time="0.001"/>
+  <testcase name="payload decoders reject trailing data()" classname="kvdb.ProtocolTest" time="0.001"/>
+  <testcase name="malformed headers are rejected()" classname="kvdb.ProtocolTest" time="0.001"/>
+  <testcase name="malformed node lists are rejected()" classname="kvdb.ProtocolTest" time="0.0"/>
+  <testcase name="PUT matches the C++ big endian wire format()" classname="kvdb.ProtocolTest" time="0.01"/>
+  <testcase name="limits allow exact boundary and empty values()" classname="kvdb.ProtocolTest" time="0.001"/>
+  <testcase name="STATUS decodes key count and all node states()" classname="kvdb.ProtocolTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
